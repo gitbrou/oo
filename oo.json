@@ -1,1 +1,5 @@
-{1, None}
+    {
+      "version": "2.2.1",
+      "url": "https://github.com/gitbrou/minecraft-launcher/releases/download/v2.2.1/MineLauncher-Setup.exe",
+      "sha256": "64-символьный_хеш_файла"
+    } 
